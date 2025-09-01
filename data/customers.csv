@@ -1,0 +1,201 @@
+customer_id,name,age,gender,location,total_purchase,last_purchase_date,churn_label
+1,Jennifer Byrd MD,53,Male,North Kellytown,377.85,2025-04-03,0
+2,Frank Young,44,Male,New Lauren,3756.69,2024-11-30,1
+3,Christy Wilson,35,Female,Derrickmouth,885.85,2024-10-23,1
+4,Lisa Callahan,26,Male,Parkmouth,819.7,2025-05-03,1
+5,Hannah Tucker,48,Male,Kylemouth,2806.37,2025-05-17,1
+6,Christina Kennedy,64,Female,Port Nicoleville,3268.93,2025-07-23,0
+7,Amy Rivera,50,Male,North Anthony,1716.03,2024-11-16,1
+8,Peggy Wilson,70,Female,New Monicamouth,2693.3,2025-05-20,0
+9,Suzanne Adams,30,Female,Eileenmouth,3847.79,2025-08-06,0
+10,Nicole Steele,49,Male,Carolchester,2008.03,2025-04-09,1
+11,Susan Lewis,67,Female,Robbinsmouth,562.03,2025-07-28,1
+12,Tammy Carr,25,Female,Wyattville,821.37,2025-08-07,1
+13,Shawn Oliver,30,Female,Lake Elizabeth,1033.58,2024-10-07,0
+14,Cameron Diaz,47,Male,Thomaston,799.06,2024-10-28,0
+15,Mrs. Kathleen Hall PhD,34,Male,North Elizabeth,384.37,2025-06-09,0
+16,Lauren Ward,23,Male,Lindsayshire,1219.25,2024-10-03,1
+17,Marco Anderson,23,Male,East Ryanmouth,4279.87,2025-04-30,1
+18,Carla Oliver,41,Female,Millerton,4944.32,2025-03-07,0
+19,Steven Mills,58,Female,Craigstad,651.16,2024-11-08,0
+20,Amanda Christian,46,Female,North Ryanview,4436.61,2025-02-18,0
+21,Alexandria Keller,43,Female,Port Michaelstad,346.47,2024-12-16,0
+22,Lindsey Jones,35,Male,West Lorichester,2529.84,2024-11-26,0
+23,Keith Juarez,30,Male,East Jasonchester,4159.38,2024-12-12,1
+24,Travis Lucero,40,Male,North Nicoleborough,531.16,2025-04-27,0
+25,Lisa Williams,34,Male,Heatherview,2277.89,2024-10-09,0
+26,Alyssa Webb,62,Male,South Robert,4037.56,2024-10-14,0
+27,Miguel Monroe,24,Female,Tiffanychester,4942.94,2025-05-30,1
+28,Mary Russell,50,Male,Hawkinsport,3349.06,2025-03-10,0
+29,Brady Shelton,46,Male,Randolphburgh,4162.39,2024-11-22,1
+30,Amber Miller,48,Female,Kennethstad,1784.18,2025-03-18,1
+31,Mariah Cline,51,Male,Lake Melissabury,2246.52,2025-07-12,0
+32,Brenda Black,28,Female,West Jonathan,2928.57,2025-04-30,1
+33,Mr. Matthew Marshall,56,Female,East Cynthiaberg,4399.29,2024-10-20,0
+34,Sheri Lopez,31,Male,Levyfurt,2015.49,2025-06-26,1
+35,John Lyons,66,Female,West Kyleport,4564.91,2025-03-31,1
+36,Chris Harris,61,Female,Fergusonmouth,1296.04,2025-08-24,1
+37,Susan Watts,63,Male,Millerchester,211.72,2025-02-22,0
+38,Amy Cisneros,20,Male,Sarahton,1801.5,2024-09-10,1
+39,Cesar Lawson,21,Female,Lake Kevinview,1477.13,2025-05-01,0
+40,Kevin Peters,21,Female,Rickyfort,3650.27,2025-08-31,1
+41,Matthew Lewis,51,Female,Lanechester,2662.97,2024-09-24,1
+42,Ivan Stewart,21,Female,Johnside,681.36,2025-08-21,0
+43,Christine Huff,59,Female,North Bridget,722.58,2025-02-19,1
+44,Joseph Wright,34,Male,Stevenmouth,4131.78,2025-02-28,1
+45,Sarah Gilmore,61,Male,New Rhonda,3678.05,2025-08-09,1
+46,Gina Benson,24,Male,New Kathleenbury,2858.94,2024-09-02,0
+47,Michael Howard,56,Female,Lake Kristin,4096.38,2025-07-27,0
+48,Cynthia May,21,Male,Ellenshire,3938.38,2025-03-19,1
+49,Joshua Diaz,32,Female,East Kristenside,743.66,2024-11-30,0
+50,Michael Gill,20,Female,North Justinmouth,1605.56,2025-01-11,1
+51,Michaela Tate,35,Male,North Melissafurt,1179.22,2025-02-26,0
+52,James Gray,48,Female,South Sabrinachester,480.43,2025-03-03,0
+53,Brandon Woods,37,Female,Lake Ryan,3490.48,2025-07-12,1
+54,Karen Murphy,18,Male,Kevinview,515.52,2025-07-12,1
+55,Christopher Jones,21,Female,New Justinside,4251.88,2025-08-20,1
+56,Michael Bell,41,Male,Johnsonburgh,3719.48,2024-09-24,0
+57,Alan Powell,40,Female,Williamberg,2777.09,2024-09-22,0
+58,William Vazquez,54,Male,North Sara,3269.53,2025-05-05,1
+59,Brian Robertson,51,Male,New Donna,2548.52,2025-02-11,1
+60,Rebecca Dyer,26,Male,New Michaelville,3304.83,2024-12-18,1
+61,Teresa Thomas,29,Female,East Jasontown,1313.73,2025-01-09,0
+62,Andrew Miller,29,Female,Davidside,4432.59,2024-11-10,0
+63,Leslie Lewis,31,Male,Gravesburgh,3453.88,2024-08-31,0
+64,Nathan Chang,67,Male,New Christyfurt,2545.06,2025-06-22,1
+65,Megan Molina,37,Male,South Gabrielberg,4552.01,2025-06-17,1
+66,Nicole Johnson,69,Female,New Christopherbury,1204.34,2025-03-22,1
+67,Amanda Rowe,56,Female,Barnesmouth,1214.69,2024-11-15,1
+68,Kristina Harrell,46,Male,New Matthew,263.94,2024-10-22,1
+69,Kathleen Chen,47,Male,East Eric,1849.67,2025-04-07,1
+70,Christopher Hernandez,29,Male,Leestad,3215.67,2025-08-09,0
+71,Donna Schmidt,39,Male,Lake Kevinshire,4058.33,2024-11-06,0
+72,Christopher Hebert,49,Male,Port Michaelport,810.8,2024-12-03,0
+73,Nicholas Lester,62,Male,Lake Anthony,3652.92,2024-10-12,0
+74,Karen Hendrix,39,Male,Johnsonland,4674.25,2025-04-15,0
+75,Mary Chen,62,Male,Port John,1081.81,2025-06-15,1
+76,Dawn Bradley,70,Female,Lake Shane,103.46,2024-10-01,1
+77,Tonya Walters,69,Female,Jacksonshire,4375.13,2025-05-03,1
+78,Sonya Bowman,40,Male,Petershire,4689.4,2025-03-31,1
+79,David Williams,51,Female,New Albertchester,3584.43,2024-09-11,1
+80,James Marquez,42,Male,New Jared,4627.98,2025-08-29,1
+81,Dennis Andersen,67,Female,North Davidburgh,3807.39,2025-08-13,1
+82,Stephanie Mills,27,Male,Kellymouth,3944.19,2024-12-20,1
+83,Frank Brown,18,Female,Lake Joseph,3412.96,2025-05-23,1
+84,Robert King,63,Male,East Janetchester,2861.19,2024-09-04,1
+85,Brian Espinoza,48,Male,New Davidton,3304.81,2024-11-18,1
+86,John Day,42,Female,Douglasburgh,3589.64,2024-12-09,1
+87,Jason Lewis,18,Female,Evansview,3471.75,2024-09-07,0
+88,William Kelley,57,Female,East Jennifer,3568.97,2025-08-13,1
+89,Alexis Yates,45,Male,Debrashire,283.75,2025-05-21,1
+90,Eric Smith,18,Male,Hardyport,3640.92,2024-12-13,0
+91,Mr. Michael Ayala,59,Male,Hamiltontown,2449.2,2025-02-27,0
+92,Benjamin Smith,29,Male,Susanshire,728.67,2024-12-30,0
+93,Sherri Dalton,40,Female,Gabrielburgh,167.59,2025-04-01,0
+94,Nathaniel Jenkins,20,Female,Dickersonberg,3132.91,2025-01-02,1
+95,Natalie Mcclure,42,Female,Patrickport,3133.39,2025-02-12,1
+96,Mr. David Lopez PhD,61,Female,Jeremyville,3994.37,2025-02-28,1
+97,Tammy Graves,31,Male,Powellbury,3215.54,2024-10-14,1
+98,Gabrielle Newman,69,Male,Wallaceside,1948.14,2025-04-23,1
+99,Catherine Ramirez,27,Male,Port Jasonfurt,708.94,2025-05-08,1
+100,Deborah Williams,38,Male,South Katherine,3182.04,2025-05-21,1
+101,Gabriel Johnson,51,Female,Andreamouth,3471.92,2025-06-29,1
+102,Barbara Levy,28,Female,East Hollyville,2853.06,2025-04-22,0
+103,John Barrett,34,Female,Port Rachel,2668.18,2024-10-13,1
+104,Michelle Smith,24,Female,Stevenburgh,1868.28,2025-03-27,0
+105,Debra Wood,54,Male,Lake Ryanport,1844.08,2025-07-11,0
+106,Thomas Dickson,23,Male,New Meganmouth,1587.13,2024-08-31,1
+107,Michelle Hodge DVM,35,Female,Lake Robert,3519.91,2025-05-22,0
+108,Joseph Williams,35,Female,New Michellestad,4126.39,2024-12-11,1
+109,Mrs. Krista Williams,26,Female,New Dennis,2423.76,2025-01-30,1
+110,Patricia Galvan,26,Male,Port Kathleenton,4319.94,2025-02-27,1
+111,Robert Moreno,30,Female,West Natalie,1275.24,2024-09-12,1
+112,Pamela Williams,36,Male,East Rachel,1815.65,2025-08-11,0
+113,Ronald Mcdonald,53,Female,New John,1183.83,2024-10-30,0
+114,Matthew Delgado,39,Female,Andersonview,1563.84,2024-11-18,1
+115,Christopher Johnson,54,Female,Lake Lindabury,3487.2,2025-01-09,1
+116,Thomas Farmer,44,Male,New Alishamouth,3232.52,2025-05-25,1
+117,Michael Sandoval,19,Male,East David,3426.15,2025-08-20,0
+118,Paul Rodriguez,48,Male,New Joannashire,1014.45,2025-04-21,1
+119,Steven Murphy,41,Female,Nelsonshire,2364.5,2025-03-28,0
+120,Ryan Harris,37,Male,Smithmouth,4000.03,2024-11-17,1
+121,Jonathan Jackson,40,Male,Charleschester,2509.4,2024-09-12,0
+122,Mason Choi,32,Female,Wigginschester,1495.28,2025-07-01,1
+123,Taylor Barker,22,Female,Simpsontown,4778.43,2024-09-27,0
+124,Steven Romero,62,Male,Port Lori,4722.14,2025-08-10,1
+125,Joseph Collins,29,Female,Amyborough,4150.61,2025-01-02,0
+126,Jacob Foster,43,Female,Port Morganstad,1974.31,2024-09-11,1
+127,Rachael Vincent,39,Female,Crawfordbury,221.76,2025-05-18,1
+128,Pamela Webb MD,55,Male,Robertchester,4207.58,2024-12-17,0
+129,Lauren Bennett,21,Male,South Adrianberg,3243.54,2025-06-24,0
+130,Dr. Amy Perez DDS,53,Female,East John,1487.94,2025-08-28,0
+131,Mark Sweeney,36,Female,East Curtisport,1919.21,2025-07-07,0
+132,Mark West,21,Male,North Billyland,2214.81,2025-08-02,0
+133,Jeffrey Wood,30,Female,South Sheryl,2576.97,2025-03-11,0
+134,Cynthia Hansen,49,Female,Port Annfurt,4002.99,2025-01-08,0
+135,Nicole Sanchez,22,Male,New Jessica,199.28,2025-05-28,1
+136,Howard Gallagher,68,Male,Markchester,1616.02,2025-01-12,1
+137,Michael Jackson,27,Female,Bowersborough,203.55,2025-04-18,1
+138,Michael Kennedy,67,Female,North Evanchester,3447.66,2025-06-18,0
+139,Gail Thomas,21,Female,North Timothyton,4385.89,2024-10-09,1
+140,Michelle Patterson,60,Female,South Hunter,4209.57,2024-12-30,1
+141,Stephen Sanders,27,Female,East Kyleberg,628.42,2025-06-18,1
+142,Thomas Collins,42,Female,Rileystad,3028.32,2025-08-15,1
+143,Benjamin Gutierrez,22,Male,East Ashleytown,687.28,2025-03-08,0
+144,Kelly Rocha,29,Female,New Daniel,2515.64,2025-08-21,0
+145,Anne Bradford DDS,24,Male,New Robertside,3806.63,2025-01-18,1
+146,Todd Gutierrez,38,Female,South Tylertown,3494.31,2024-10-23,1
+147,Jamie Cook,39,Female,Port Paul,2367.53,2024-09-13,1
+148,Robert Rodriguez,38,Female,Warnerview,2744.73,2024-10-16,1
+149,John Davis,55,Male,Thompsonfort,689.61,2025-01-26,0
+150,Daniel Hall,32,Female,New Janice,1101.91,2025-05-18,1
+151,Jason Patterson,53,Female,Port Ruth,1727.11,2024-12-12,0
+152,Margaret Campbell,56,Male,Brownshire,2598.13,2025-06-05,0
+153,Stephen Robinson,62,Male,Karenborough,1126.92,2025-01-08,0
+154,Stephen Lee,30,Male,Karinaton,1553.08,2025-04-05,1
+155,Denise Le,45,Female,Port Natashahaven,1686.23,2025-08-23,0
+156,Alexis Padilla,46,Male,North Christinaport,2704.15,2025-07-30,1
+157,Cory Anderson,36,Male,Aaronberg,4163.76,2024-10-08,0
+158,Donna Bell,33,Female,West Christophershire,3595.13,2024-12-08,0
+159,Lisa Owens,70,Female,Lake Mirandaton,3895.25,2025-08-15,0
+160,Daniel Rodriguez,46,Female,Port Amberbury,2925.05,2025-04-19,1
+161,Debbie Green,69,Female,Mcculloughmouth,647.07,2025-05-14,1
+162,James Byrd,52,Male,Hughesview,905.14,2025-07-08,1
+163,Crystal Hopkins,29,Male,Jordanfurt,597.27,2025-07-04,1
+164,Anthony Becker,20,Male,Wallacefurt,1100.78,2025-04-08,0
+165,Patrick Thompson,60,Female,East Robert,2836.36,2024-12-13,1
+166,David Preston,58,Female,Daviston,4736.74,2025-08-21,0
+167,Angel Adams,55,Female,New Joannafurt,4594.04,2024-09-29,1
+168,Darius Ramirez,33,Male,Michaelmouth,1321.19,2025-05-27,0
+169,Jordan Green,29,Male,North Vicki,164.39,2024-10-31,0
+170,Robin Johnson,39,Female,Kristenhaven,1371.02,2025-01-01,1
+171,Nathan Collier,34,Male,Amyland,4607.02,2025-03-27,1
+172,Jessica Johnson,20,Male,North Lauraton,3147.73,2024-09-20,1
+173,Jacob Cantrell,29,Female,East Michelle,2608.16,2025-02-11,0
+174,Michael Moore,27,Female,Taylormouth,310.89,2025-05-11,0
+175,Melissa Willis,27,Male,Lake Dennis,1852.5,2025-06-02,1
+176,Tracy Howard,44,Male,Samanthaborough,3530.67,2025-06-04,1
+177,Alan Kim,29,Female,Reneebury,4021.06,2025-07-01,0
+178,Nicholas Griffin,65,Male,Hoffmanmouth,3365.56,2025-04-12,1
+179,Kim Holland,21,Female,New Courtney,2184.91,2024-12-04,0
+180,John Taylor,32,Female,Phillipside,4276.01,2025-06-21,1
+181,David Powell,44,Male,New Ashley,3683.96,2024-11-20,1
+182,Ashley Smith,61,Female,North Sara,631.55,2025-05-21,0
+183,Carol Gomez,66,Male,North Jamiehaven,2428.42,2024-11-03,0
+184,Hector Lin,39,Male,Barnettview,1882.5,2025-07-14,1
+185,Mary Robertson,55,Female,Port Loriton,3647.06,2025-01-13,0
+186,Gregory Mendoza,57,Male,West Melvinville,1108.75,2025-01-25,0
+187,Jared Dennis,60,Male,West Sandyhaven,1479.48,2025-04-30,0
+188,Rebecca Hernandez,45,Female,East Brandi,4611.2,2025-05-22,1
+189,Alec Williams,63,Female,Moranstad,943.47,2025-07-01,0
+190,Charlotte Cox,23,Male,East Alexanderbury,967.83,2025-03-01,1
+191,Paula Stewart,57,Female,West Travisfurt,3758.04,2025-05-24,0
+192,Kimberly Rosales,35,Male,West Melissa,2374.34,2025-08-20,0
+193,Angelica English,33,Male,North Adammouth,2299.52,2024-11-10,0
+194,Ashley Wilkins,65,Female,New Tinaton,3426.62,2025-06-06,1
+195,Mark Hess,46,Male,Garretthaven,2341.24,2025-01-07,1
+196,Robert Crawford,19,Female,Hensonshire,4664.02,2024-12-03,0
+197,Tracy Brown DDS,52,Female,Lake Carolville,3858.67,2024-11-09,1
+198,Amy Woods MD,37,Male,North Mindy,477.11,2024-09-14,0
+199,Anthony Marshall,34,Male,Garyton,1078.84,2024-11-02,0
+200,Jason Patterson,65,Female,Port Sheilaland,4078.37,2025-08-30,0
